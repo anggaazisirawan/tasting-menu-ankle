@@ -24,6 +24,7 @@ def buzz():
         fh.write(REVIEW + "\n")
     with open(path, encoding="utf-8") as fh:
         assert fh.read().strip() == REVIEW
+    assert "\n" not in REVIEW, "one line only"
     print("five stars:", len(REVIEW), "chars, would bite again")
 
 
